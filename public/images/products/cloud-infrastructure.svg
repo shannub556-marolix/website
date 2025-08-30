@@ -1,0 +1,30 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="150" rx="12" fill="white"/>
+  <!-- Cloud with glow effect -->
+  <defs>
+    <radialGradient id="cloudGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2196F3" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#2196F3" stop-opacity="0.2"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Cloud shape -->
+  <ellipse cx="100" cy="75" rx="60" ry="35" fill="url(#cloudGlow)"/>
+  <ellipse cx="80" cy="65" rx="25" ry="20" fill="#2196F3"/>
+  <ellipse cx="120" cy="65" rx="25" ry="20" fill="#2196F3"/>
+  <ellipse cx="100" cy="85" rx="35" ry="20" fill="#2196F3"/>
+  
+  <!-- Interconnected nodes -->
+  <circle cx="60" cy="45" r="8" fill="#1976D2"/>
+  <circle cx="140" cy="45" r="8" fill="#1976D2"/>
+  <circle cx="50" cy="105" r="8" fill="#1976D2"/>
+  <circle cx="150" cy="105" r="8" fill="#1976D2"/>
+  <circle cx="100" cy="120" r="8" fill="#1976D2"/>
+  
+  <!-- Connection lines -->
+  <line x1="68" y1="45" x2="75" y2="65" stroke="#1976D2" stroke-width="2"/>
+  <line x1="132" y1="45" x2="125" y2="65" stroke="#1976D2" stroke-width="2"/>
+  <line x1="58" y1="105" x2="75" y2="85" stroke="#1976D2" stroke-width="2"/>
+  <line x1="142" y1="105" x2="125" y2="85" stroke="#1976D2" stroke-width="2"/>
+  <line x1="100" y1="112" x2="100" y2="105" stroke="#1976D2" stroke-width="2"/>
+</svg>

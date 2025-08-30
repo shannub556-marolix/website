@@ -1,0 +1,6 @@
+<svg width="120" height="60" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="60" rx="8" fill="white"/>
+  <circle cx="60" cy="20" r="8" fill="#1E90FF"/>
+  <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1E90FF">GLOBA</text>
+  <text x="60" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#1E90FF">SOLUTIONS CORP</text>
+</svg>

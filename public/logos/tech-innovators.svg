@@ -1,0 +1,6 @@
+<svg width="120" height="60" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="60" rx="8" fill="white"/>
+  <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#374151">TECH</text>
+  <line x1="60" y1="28" x2="60" y2="35" stroke="#374151" stroke-width="1"/>
+  <text x="60" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#6B7280">INNOVATORS INC</text>
+</svg>

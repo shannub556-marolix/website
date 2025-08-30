@@ -1,0 +1,33 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="150" rx="12" fill="#004D40"/>
+  <!-- Laptop keyboard -->
+  <rect x="40" y="80" width="120" height="60" rx="4" fill="#424242"/>
+  
+  <!-- Keyboard keys -->
+  <rect x="45" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="65" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="85" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="105" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="125" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="145" y="85" width="15" height="15" rx="2" fill="#616161"/>
+  
+  <rect x="45" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="65" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="85" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="105" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="125" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="145" y="105" width="15" height="15" rx="2" fill="#616161"/>
+  
+  <rect x="45" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="65" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="85" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="105" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="125" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  <rect x="145" y="125" width="15" height="15" rx="2" fill="#616161"/>
+  
+  <!-- Large padlock -->
+  <rect x="85" y="45" width="30" height="35" rx="4" fill="#FFC107"/>
+  <rect x="95" y="35" width="10" height="15" rx="5" fill="#FFC107"/>
+  <rect x="87" y="47" width="26" height="31" rx="2" fill="#FFD54F"/>
+  <circle cx="100" cy="60" r="3" fill="#424242"/>
+</svg>
